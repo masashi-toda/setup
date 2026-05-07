@@ -51,3 +51,5 @@
 ## 4.Softwares (GUI)
     - brew install --cask ghostty
     - brew install --cask cursor
+	- brew install git
+	- brew install gh
